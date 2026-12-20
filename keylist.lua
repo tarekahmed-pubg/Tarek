@@ -10,16 +10,16 @@ return {
         max_devices = 20,
         SLOT = "1"
     },
-    ["DEMO123"] = {
+    ["Demo123"] = {
         type = "DEMO",
         expiry = "2026-08-01",
         valid = true,
         max_devices = 5,
         SLOT = "2"
     },
-    ["SINGLE_USER"] = {
+    ["r_f_r3_vip"] = {
         type = "VIP",
-        expiry = "2025-01-01",
+        expiry = "2026-12-31",
         valid = true,
         max_devices = 1,
         SLOT = "3"
